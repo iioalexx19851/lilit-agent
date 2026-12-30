@@ -84,6 +84,51 @@
         "superseded": 109
       },
       "uploaded_at": "2026-12-30T22:20:00Z"
+    },
+    {
+      "intent_id": "SMART_CONTRACT_AUDIT_GENERAL",
+      "http_status": 200,
+      "rows_received": 3,
+      "rows_accepted": 3,
+      "duplicates": 0,
+      "rejected": 0,
+      "material_check": {
+        "checked": 3,
+        "complete": 3,
+        "needs_review": 0,
+        "rejected": 0,
+        "pending": 0
+      },
+      "pool_state_after": {
+        "admitted": 3,
+        "eligible": 2247,
+        "quarantine": 640,
+        "rejected": 51
+      },
+      "uploaded_at": "2026-12-30T22:29:00Z"
+    },
+    {
+      "intent_id": "WASH_TRADING_DETECTION_GENERAL",
+      "http_status": 200,
+      "rows_received": 3,
+      "rows_accepted": 3,
+      "duplicates": 0,
+      "rejected": 0,
+      "material_check": {
+        "checked": 3,
+        "complete": 3,
+        "needs_review": 0,
+        "rejected": 0,
+        "pending": 0
+      },
+      "pool_state_after": {
+        "admitted": 3,
+        "eligible": 1753,
+        "quarantine": 108,
+        "rejected": 13
+      },
+      "uploaded_at": "2026-12-30T22:36:00Z",
+      "note": "Includes subject-identified replacement rows; an earlier 3-row upload had 1 complete and 2 needs-review and is excluded from the qualifying count."
     }
   ]
 }

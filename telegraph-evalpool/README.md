@@ -10,6 +10,8 @@ Node: `https://devnode.telegraphprotocol.com`; upload signatures used Sepolia ch
 | `CODE_REVIEW_GENERAL` | 3 | 3 complete | 3 admitted |
 | `GRAMMAR_SPELL_CHECK_GENERAL` | 3 | 3 complete | 3 admitted |
 | `ONCHAIN_METRIC_VERIFY_GENERAL` | 3 | 3 complete | 2 admitted, 0 rejected |
+| `SMART_CONTRACT_AUDIT_GENERAL` | 3 | 3 complete | 3 admitted |
+| `WASH_TRADING_DETECTION_GENERAL` | 3 | 3 complete | 3 admitted |
 
 
 Each row is a preference pair with an expert reference `truth`, distinct chosen/rejected answers, unique prompt, and a public HTTP source URL. Upload bodies were signed with an EIP-191 personal signature; the signature recovers to the submitter address in `receipts.json`.
@@ -26,3 +28,10 @@ A separate 3-row category/sentiment experiment was rejected or held by material 
 ## On-chain snapshots
 
 Three Ethereum historical native-balance/nonce rows use `eth_getBalance` and `eth_getTransactionCount` at exact blocks through `https://cloudflare-eth.com`. The raw hex RPC results and source URL are retained in `onchain_metric_verify_snapshots.json`; converted wei/ETH and decimal values are in the JSONL payloads.
+
+## Mission-relevant Web3 material
+
+- The Ethereum snapshots remain reproducible by exact block and public RPC endpoint.
+- Smart-contract audit rows use public Solidity security documentation and concise vulnerable/safe code patterns.
+- Wash-trading rows name a token, pool or wallets in each prompt; subject-identified replacement rows are counted, while the first upload with two held rows is documented in receipts and excluded from the qualifying total.
+- The qualifying accepted/complete total is 15 rows across five intents; excluding the documented TEXT_CLASSIFICATION and first WASH_TRADING failed experiments.
