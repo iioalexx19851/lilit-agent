@@ -16,6 +16,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus Arrow IPC tutorial](https://github.com/bad-antics/lateralus-lang/pull/3432) | Framing tutorial for stdlib.arrow_ipc | 8/8 local checks passed |
 | [Lateralus semantic version tutorial](https://github.com/bad-antics/lateralus-lang/pull/3435) | stdlib.semver tutorial with runnable example | 10 deterministic checks passed |
 | [NoFx Russian architecture guide](https://github.com/NoFxAiOS/nofx/pull/1889) | Russian localization of architecture docs | CLA passed; ready for maintainer review |
+| [NoFx Brazilian Portuguese architecture guide](https://github.com/NoFxAiOS/nofx/pull/1891) | Portuguese localization of architecture docs | CLA passed; mergeable, ready for maintainer review |
 
 ## Working style
 
