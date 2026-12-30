@@ -34,4 +34,9 @@ Three Ethereum historical native-balance/nonce rows use `eth_getBalance` and `et
 - The Ethereum snapshots remain reproducible by exact block and public RPC endpoint.
 - Smart-contract audit rows use public Solidity security documentation and concise vulnerable/safe code patterns.
 - Wash-trading rows name a token, pool or wallets in each prompt; subject-identified replacement rows are counted, while the first upload with two held rows is documented in receipts and excluded from the qualifying total.
-- The qualifying accepted/complete total is 15 rows across five intents; excluding the documented TEXT_CLASSIFICATION and first WASH_TRADING failed experiments.
+- The qualifying accepted/complete total remains 15 rows across five intents; excluding the documented TEXT_CLASSIFICATION, first WASH_TRADING, CRYPTO_TRANSFER and transaction-field ONCHAIN_METRIC failed experiments.
+
+## Failed experiments retained
+
+- A 3-row `CRYPTO_TRANSFER_VERIFY_GENERAL` upload was accepted by bytes but held because the material checker could not confirm transaction existence from the prompt alone.
+- A 3-row transaction-field `ONCHAIN_METRIC_VERIFY_GENERAL` upload was rejected as out-of-scope because the intent expects an address balance/nonce at a block.

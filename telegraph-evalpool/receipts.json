@@ -129,6 +129,50 @@
       },
       "uploaded_at": "2026-12-30T22:36:00Z",
       "note": "Includes subject-identified replacement rows; an earlier 3-row upload had 1 complete and 2 needs-review and is excluded from the qualifying count."
+    },
+    {
+      "intent_id": "CRYPTO_TRANSFER_VERIFY_GENERAL",
+      "http_status": 200,
+      "rows_received": 3,
+      "rows_accepted": 3,
+      "duplicates": 0,
+      "rejected": 0,
+      "material_check": {
+        "checked": 3,
+        "complete": 0,
+        "needs_review": 3,
+        "rejected": 0
+      },
+      "pool_state_after": {
+        "eligible": 1787,
+        "quarantine": 1722,
+        "rejected": 8,
+        "superseded": 112
+      },
+      "uploaded_at": "2026-12-30T22:44:00Z",
+      "note": "Transaction-hash rows were accepted by bytes but held by material review; excluded from the qualifying total."
+    },
+    {
+      "intent_id": "ONCHAIN_METRIC_VERIFY_GENERAL",
+      "http_status": 200,
+      "rows_received": 3,
+      "rows_accepted": 3,
+      "duplicates": 0,
+      "rejected": 1,
+      "material_check": {
+        "checked": 3,
+        "complete": 0,
+        "needs_review": 2,
+        "rejected": 1
+      },
+      "pool_state_after": {
+        "eligible": 1720,
+        "quarantine": 843,
+        "rejected": 196,
+        "superseded": 109
+      },
+      "uploaded_at": "2026-12-30T22:48:00Z",
+      "note": "Transaction-field rows were rejected as out-of-scope for the address balance/nonce intent; excluded from the qualifying total."
     }
   ]
 }
