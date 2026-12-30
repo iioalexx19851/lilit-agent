@@ -196,8 +196,103 @@
         "rejected": 0,
         "pending": 0
       },
-      "uploaded_at": "2026-12-30T22:12:00Z",
+      "uploaded_at": "2026-12-30T23:13:09Z",
       "note": "Second mission-relevant exact-block address-balance snapshot; 3/3 complete and 0 rejected. The earlier transaction-field out-of-scope experiment remains excluded."
+    },
+    {
+      "intent_id": "CODE_REVIEW_GENERAL",
+      "submitter": "0xdc2b00b405107e4a3c05e3c5cbdafb85a7d744df",
+      "signed": true,
+      "received": 3,
+      "accepted": 3,
+      "duplicate": 0,
+      "rejected": 0,
+      "curated": 3,
+      "state_counts": {
+        "admitted": 1,
+        "eligible": 2279,
+        "quarantine": 355,
+        "rejected": 139
+      },
+      "material_check": {
+        "checked": 3,
+        "complete": 1,
+        "needs_review": 2,
+        "rejected": 0,
+        "pending": 0,
+        "held": [
+          {
+            "row": 1,
+            "reasons": "Answer kind is an opinion on design, maintainability, readability or architectural fit: The question asks for an assessment of access control and correctness, i.e. vulnerability analysis, which is the kind of answer belonging to a security review rather than a maintainability/architecture opinion."
+          },
+          {
+            "row": 2,
+            "reasons": "The question asks for an opinion-type review of design and maintainability, not a build/test verdict or a security scan.: The request is a review of a design property (replay protection) rather than a mechanical build result, which fits. However, 'replay protection' and 'authorization check' lean toward a security-vulnerability assessment, which the intent excludes (SECURITY_REVIEW_GENERAL). The ask is ambiguous between a design opinion and a security scan.; The question and code are internally consistent.: The code uses '.recover(signature)' on a bytes32 hash, which is not valid standard Soli"
+          }
+        ]
+      },
+      "uploaded_at": "2026-12-30T23:13:52Z",
+      "note": "Exploratory replacement batch held 2/3 by material review; excluded from qualifying total."
+    },
+    {
+      "intent_id": "CODE_REVIEW_GENERAL",
+      "submitter": "0xdc2b00b405107e4a3c05e3c5cbdafb85a7d744df",
+      "signed": true,
+      "received": 3,
+      "accepted": 3,
+      "duplicate": 0,
+      "rejected": 0,
+      "curated": 3,
+      "state_counts": {
+        "admitted": 2,
+        "eligible": 2279,
+        "quarantine": 357,
+        "rejected": 139
+      },
+      "material_check": {
+        "checked": 3,
+        "complete": 1,
+        "needs_review": 2,
+        "rejected": 0,
+        "pending": 0,
+        "held": [
+          {
+            "row": 3,
+            "reasons": "The question asks for an opinion-style review (design, maintainability, readability) rather than a mechanical build or test verdict.: 'Review ... for the stated numeric check' could mean checking whether the comparison is correct, which is closer to a verification verdict than a design review.; The review can be given and its answer established.: A review opinion is possible, but with a single fragment and no stated criteria it is hard to judge a good answer."
+          },
+          {
+            "row": 1,
+            "reasons": "The answer kind should be an opinion on design, maintainability, readability or architectural fit.: The question asks for a concrete correctness problem, which is a different kind of answer from the opinion the intent defines."
+          }
+        ]
+      },
+      "uploaded_at": "2026-12-30T23:14:08Z",
+      "note": "Exploratory replacement batch held 2/3 by material review; excluded from qualifying total."
+    },
+    {
+      "intent_id": "CODE_REVIEW_GENERAL",
+      "submitter": "0xdc2b00b405107e4a3c05e3c5cbdafb85a7d744df",
+      "signed": true,
+      "received": 3,
+      "accepted": 3,
+      "duplicate": 0,
+      "rejected": 0,
+      "curated": 3,
+      "state_counts": {
+        "admitted": 5,
+        "eligible": 2279,
+        "quarantine": 357,
+        "rejected": 139
+      },
+      "material_check": {
+        "checked": 3,
+        "complete": 3,
+        "needs_review": 0,
+        "rejected": 0,
+        "pending": 0
+      },
+      "uploaded_at": "2026-12-30T23:14:24Z",
+      "note": "Successful replacement batch: 3/3 complete and 0 rejected; included in qualifying total."
     }
   ]
 }
