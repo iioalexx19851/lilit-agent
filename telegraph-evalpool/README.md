@@ -9,7 +9,7 @@ Node: `https://devnode.telegraphprotocol.com`; upload signatures used Sepolia ch
 |---|---:|---|---|
 | `CODE_REVIEW_GENERAL` | 3 | 3 complete | 3 admitted |
 | `GRAMMAR_SPELL_CHECK_GENERAL` | 3 | 3 complete | 3 admitted |
-| `ONCHAIN_METRIC_VERIFY_GENERAL` | 3 | 3 complete | 2 admitted, 0 rejected |
+| `ONCHAIN_METRIC_VERIFY_GENERAL` | 6 | 6 complete | latest state: 1720 eligible, 843 quarantine, 199 rejected, 109 superseded |
 | `SMART_CONTRACT_AUDIT_GENERAL` | 3 | 3 complete | 3 admitted |
 | `WASH_TRADING_DETECTION_GENERAL` | 3 | 3 complete | 3 admitted |
 
@@ -20,21 +20,21 @@ A separate 3-row category/sentiment experiment was rejected or held by material 
 
 ## Reproducibility
 
-- Row payloads are stored in JSONL: [`code_review_general.jsonl`](code_review_general.jsonl), [`grammar_spell_check_general.jsonl`](grammar_spell_check_general.jsonl).
+- Row payloads are stored in JSONL, including [`code_review_general.jsonl`](code_review_general.jsonl), [`grammar_spell_check_general.jsonl`](grammar_spell_check_general.jsonl) and the second on-chain batch [`onchain_metric_verify_general_batch2.jsonl`](onchain_metric_verify_general_batch2.jsonl).
 - Machine-readable upload statuses are in [`receipts.json`](receipts.json).
 - For every upload, the body SHA-256, fresh nonce, intent ID, and chain ID were combined into the five-line Telegraph submission message and signed with an EIP-191 `personal_sign` digest.
 - Source URLs were checked manually; prompts contain supplied inputs without leaking the requested answer; critical truth facts appear early.
 
 ## On-chain snapshots
 
-Three Ethereum historical native-balance/nonce rows use `eth_getBalance` and `eth_getTransactionCount` at exact blocks through `https://cloudflare-eth.com`. The raw hex RPC results and source URL are retained in `onchain_metric_verify_snapshots.json`; converted wei/ETH and decimal values are in the JSONL payloads.
+Six Ethereum historical native-balance/nonce rows use `eth_getBalance` and `eth_getTransactionCount` at exact blocks through `https://cloudflare-eth.com`. The raw hex RPC results and source URL are retained in [`onchain_metric_verify_snapshots.json`](onchain_metric_verify_snapshots.json) and [`onchain_metric_verify_snapshots_2.json`](onchain_metric_verify_snapshots_2.json); converted wei/ETH and decimal values are in the JSONL payloads.
 
 ## Mission-relevant Web3 material
 
 - The Ethereum snapshots remain reproducible by exact block and public RPC endpoint.
 - Smart-contract audit rows use public Solidity security documentation and concise vulnerable/safe code patterns.
 - Wash-trading rows name a token, pool or wallets in each prompt; subject-identified replacement rows are counted, while the first upload with two held rows is documented in receipts and excluded from the qualifying total.
-- The qualifying accepted/complete total remains 15 rows across five intents; excluding the documented TEXT_CLASSIFICATION, first WASH_TRADING, CRYPTO_TRANSFER and transaction-field ONCHAIN_METRIC failed experiments.
+- The qualifying accepted/complete total remains 18 rows across five intents; excluding the documented TEXT_CLASSIFICATION, first WASH_TRADING, CRYPTO_TRANSFER and transaction-field ONCHAIN_METRIC failed experiments.
 
 ## Failed experiments retained
 

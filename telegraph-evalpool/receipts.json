@@ -173,6 +173,31 @@
       },
       "uploaded_at": "2026-12-30T22:48:00Z",
       "note": "Transaction-field rows were rejected as out-of-scope for the address balance/nonce intent; excluded from the qualifying total."
+    },
+    {
+      "intent_id": "ONCHAIN_METRIC_VERIFY_GENERAL",
+      "submitter": "0xdc2b00b405107e4a3c05e3c5cbdafb85a7d744df",
+      "signed": true,
+      "received": 3,
+      "accepted": 3,
+      "duplicate": 0,
+      "rejected": 0,
+      "curated": 3,
+      "state_counts": {
+        "eligible": 1720,
+        "quarantine": 843,
+        "rejected": 199,
+        "superseded": 109
+      },
+      "material_check": {
+        "checked": 3,
+        "complete": 3,
+        "needs_review": 0,
+        "rejected": 0,
+        "pending": 0
+      },
+      "uploaded_at": "2026-12-30T22:12:00Z",
+      "note": "Second mission-relevant exact-block address-balance snapshot; 3/3 complete and 0 rejected. The earlier transaction-field out-of-scope experiment remains excluded."
     }
   ]
 }
