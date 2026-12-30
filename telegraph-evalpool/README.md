@@ -9,6 +9,8 @@ Node: `https://devnode.telegraphprotocol.com`; upload signatures used Sepolia ch
 |---|---:|---|---|
 | `CODE_REVIEW_GENERAL` | 3 | 3 complete | 3 admitted |
 | `GRAMMAR_SPELL_CHECK_GENERAL` | 3 | 3 complete | 3 admitted |
+| `ONCHAIN_METRIC_VERIFY_GENERAL` | 3 | 3 complete | 2 admitted, 0 rejected |
+
 
 Each row is a preference pair with an expert reference `truth`, distinct chosen/rejected answers, unique prompt, and a public HTTP source URL. Upload bodies were signed with an EIP-191 personal signature; the signature recovers to the submitter address in `receipts.json`.
 
@@ -20,3 +22,7 @@ A separate 3-row category/sentiment experiment was rejected or held by material 
 - Machine-readable upload statuses are in [`receipts.json`](receipts.json).
 - For every upload, the body SHA-256, fresh nonce, intent ID, and chain ID were combined into the five-line Telegraph submission message and signed with an EIP-191 `personal_sign` digest.
 - Source URLs were checked manually; prompts contain supplied inputs without leaking the requested answer; critical truth facts appear early.
+
+## On-chain snapshots
+
+Three Ethereum historical native-balance/nonce rows use `eth_getBalance` and `eth_getTransactionCount` at exact blocks through `https://cloudflare-eth.com`. The raw hex RPC results and source URL are retained in `onchain_metric_verify_snapshots.json`; converted wei/ETH and decimal values are in the JSONL payloads.

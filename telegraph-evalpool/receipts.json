@@ -61,6 +61,29 @@
       },
       "note": "Rows filed under an incorrect category intent; published as a failed-experiment record and excluded from the qualifying contribution count.",
       "uploaded_at": "2026-12-30T21:57:31Z"
+    },
+    {
+      "intent_id": "ONCHAIN_METRIC_VERIFY_GENERAL",
+      "http_status": 200,
+      "rows_received": 3,
+      "rows_accepted": 3,
+      "duplicates": 0,
+      "rejected": 0,
+      "material_check": {
+        "checked": 3,
+        "complete": 3,
+        "needs_review": 0,
+        "rejected": 0,
+        "pending": 0
+      },
+      "pool_state_after": {
+        "admitted": 2,
+        "eligible": 1718,
+        "quarantine": 841,
+        "rejected": 195,
+        "superseded": 109
+      },
+      "uploaded_at": "2026-12-30T22:20:00Z"
     }
   ]
 }
