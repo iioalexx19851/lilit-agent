@@ -8,7 +8,7 @@ Node: `https://devnode.telegraphprotocol.com`; upload signatures used Sepolia ch
 | Intent | Rows uploaded | Material check | Current pool state after upload |
 |---|---:|---|---|
 | `CODE_REVIEW_GENERAL` | 6 | 6 complete (successful qualifying rows) | latest successful state: 5 admitted, 0 rejected |
-| `GRAMMAR_SPELL_CHECK_GENERAL` | 3 | 3 complete | 3 admitted |
+| `GRAMMAR_SPELL_CHECK_GENERAL` | 6 | 6 complete | latest successful state: 3 admitted |
 | `ONCHAIN_METRIC_VERIFY_GENERAL` | 6 | 6 complete | latest state: 1720 eligible, 843 quarantine, 199 rejected, 109 superseded |
 | `SMART_CONTRACT_AUDIT_GENERAL` | 3 | 3 complete | 3 admitted |
 | `WASH_TRADING_DETECTION_GENERAL` | 3 | 3 complete | 3 admitted |
@@ -34,7 +34,7 @@ Six Ethereum historical native-balance/nonce rows use `eth_getBalance` and `eth_
 - The Ethereum snapshots remain reproducible by exact block and public RPC endpoint.
 - Smart-contract audit rows use public Solidity security documentation and concise vulnerable/safe code patterns.
 - Wash-trading rows name a token, pool or wallets in each prompt; subject-identified replacement rows are counted, while the first upload with two held rows is documented in receipts and excluded from the qualifying total.
-- The qualifying accepted/complete total remains 21 rows across five intents; excluding the documented TEXT_CLASSIFICATION, first WASH_TRADING, CRYPTO_TRANSFER, transaction-field ONCHAIN_METRIC and two held CODE_REVIEW replacement experiments.
+- The qualifying accepted/complete total is now 24 rows across five intents; excluding the documented TEXT_CLASSIFICATION, first WASH_TRADING, CRYPTO_TRANSFER, transaction-field ONCHAIN_METRIC and two held CODE_REVIEW replacement experiments.
 
 ## Failed experiments retained
 
