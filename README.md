@@ -25,6 +25,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [MergeOS BeeAR PR #167 QA verification](https://github.com/mergeos-bounties/BeeAR/pull/167#issuecomment-8246955979) | Node syntax/module checks and UI/evidence review | Syntax and helper checks pass; UI integration, screenshot, build/test evidence, and claim chain missing |
 | [MergeOS BloggerEasy PR #177 QA verification](https://github.com/mergeos-bounties/BloggerEasy/pull/177#issuecomment-8247454546) | Theme XML generation/validation, full pytest, and bounty-evidence review | 4 targeted passed; 109 passed / 4 skipped; XML validation pass; trailing whitespace and evidence incomplete |
 | [MergeOS NeraJob PR #170 QA verification](https://github.com/mergeos-bounties/NeraJob/pull/170#issuecomment-8248036286) | EURES scraper, mocked/offline tests, CLI, ToS documentation, and bounty-chain review | 4 focused passed; 153 passed; offline CLI pass; 3 changed-file lint errors and CI evidence missing |
+| [Lateralus Vector.dot PR #3482 QA](https://github.com/bad-antics/lateralus-lang/pull/3482#pullrequestreview-6572171192) | Float-cancellation bug fix, exact-recompute path, and regression review | Base NaN reproduced; patch 6.0 both orders; 43 focused and 2063 full tests passed; request changes for missing signed-off commit |
 
 ## Working style
 
