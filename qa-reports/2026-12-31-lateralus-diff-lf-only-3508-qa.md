@@ -1,10 +1,10 @@
-# Lateralus PR #3519 — formatter LF-only diff output
+# Lateralus PR #3508 QA — formatter LF-only diff output
 
 **Date:** 2026-12-31  
 **Issue:** bad-antics/lateralus-lang#3505  
-**Pull request:** https://github.com/bad-antics/lateralus-lang/pull/3519  
+**Pull request:** https://github.com/bad-antics/lateralus-lang/pull/3508  
 **Base:** `68afa7d90e614d7f874b996aabe3377608a824e0`  
-**Head:** `5dcb445cfb207dcce5a142280e6c367255849a4e`  
+**Head:** `1d551d97714832735a68431e90c2ebf1cd288d56`  
 **Status:** open and mergeable  
 **Signed-off-by:** present  
 
@@ -46,4 +46,4 @@ The new regression writes the formatter output into a `BytesIO`-backed text stdo
 
 ## Result
 
-Submitted [PR #3519](https://github.com/bad-antics/lateralus-lang/pull/3519). The formatter now emits a Git-applicable LF-only patch for the issue reproduction instead of CRLF-only Windows output.
+I initially opened PR #3519 for the same behavior and closed it after finding the existing [PR #3508](https://github.com/bad-antics/lateralus-lang/pull/3508). Independent QA confirms #3508 is correct at the exact head: the full suite, changed-file Ruff, and diff checks pass, and the issue reproduction is covered by a buffer-only regression.

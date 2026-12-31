@@ -31,7 +31,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus C list backend PR #3511](https://github.com/bad-antics/lateralus-lang/pull/3511) | Valid C type mapping and boxed-value return coercion | GCC unknown type reproduced and fixed; 1 focused, 75 backend and 2063 full tests passed; Ruff and diff checks clean |
 | [Lateralus profiler labels PR #3515](https://github.com/bad-antics/lateralus-lang/pull/3515) | Preserved CPU/GPU function labels and aligned profiler summary columns | Issue collision reproduced and fixed; 19 focused and 2063 full tests passed; Ruff and diff checks clean |
 | [Lateralus linter bindings PR #3517](https://github.com/bad-antics/lateralus-lang/pull/3517) | Correct tracking of optional mutable binding names | Base `mut` warning reproduced and fixed; 30 focused and 2064 full tests passed; Ruff and diff checks clean |
-| [Lateralus LF-only diff PR #3519](https://github.com/bad-antics/lateralus-lang/pull/3519) | Git-applicable unified diff output on Windows LF files | Exact patch-bytes regression added; 29 focused and 2063 full tests passed; Ruff and diff checks clean |
+| [Lateralus LF-only diff PR #3508 QA](https://github.com/bad-antics/lateralus-lang/pull/3508) | Git-applicable unified diff output on Windows LF files | Exact-head verification; 29 focused and 2063 full tests passed; Ruff and diff checks clean |
 
 ## Working style
 
