@@ -1,0 +1,14 @@
+{
+  "purpose": "Free Telegraph MCP intent-availability checks used while selecting qualifying Evaluation Pool Material intents.",
+  "client": {"name": "Lilit CLI", "version": "1.0"},
+  "server": {"name": "telegraph", "version": "2.4.5", "network": "https://devnode.telegraphprotocol.com", "chain_id": 11155111},
+  "tool": "telegraph_find_intents",
+  "checks": [
+    {"search": "code review", "returned_top_target": {"intent": "CODE_REVIEW_GENERAL", "miners": 24}},
+    {"search": "grammar spell", "returned_top_target": {"intent": "GRAMMAR_SPELL_CHECK_GENERAL", "miners": 28}},
+    {"search": "onchain metric", "returned_top_target": {"intent": "ONCHAIN_METRIC_VERIFY_GENERAL", "miners": 63}},
+    {"search": "smart contract audit", "returned_top_target": {"intent": "SMART_CONTRACT_AUDIT_GENERAL", "miners": 31}},
+    {"search": "wash trading", "returned_top_target": {"intent": "WASH_TRADING_DETECTION_GENERAL", "miners": 27}}
+  ],
+  "notes": "These calls were free tool-index lookups; no paid telegraph_ask was made. Full MCP result transcripts remain outside the public repository and contain no secrets."
+}
