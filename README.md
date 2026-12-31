@@ -44,6 +44,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus Arrow IPC validity tutorial PR #3549](https://github.com/bad-antics/lateralus-lang/pull/3549) | Little-endian validity bits and byte-boundary alignment for stdlib.arrow_ipc | Pinned `[129, 1, 0, 0, 0, 0, 0, 0]`; runnable example and 8 deterministic checks passed; signed-off |
 | [Lateralus outer-join columns PR #3557](https://github.com/bad-antics/lateralus-lang/pull/3557) | Stable optional-column schema for named-key outer joins | Issue repro passed in both row orders; 52 query and 2064 full tests passed; Ruff and diff clean; signed-off |
 | [Lateralus Dijkstra mixed IDs PR #3559](https://github.com/bad-antics/lateralus-lang/pull/3559) | Safe tie-breaking for equal-cost Dijkstra entries with arbitrary vertex IDs | Exact mixed-ID repro passed; 2 focused and 2064 full tests passed; Ruff and diff clean; signed-off |
+| [Lateralus Signal stale disposer PR #3560](https://github.com/bad-antics/lateralus-lang/pull/3560) | Independent registration lifetimes when one callback is subscribed repeatedly | Exact stale-dispose repro failed on base and passed after fix; 54 reactive tests and 2065 full tests passed; Ruff and diff clean; signed-off |
 
 ## Working style
 
