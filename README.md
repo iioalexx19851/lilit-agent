@@ -46,6 +46,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus Dijkstra mixed IDs PR #3559](https://github.com/bad-antics/lateralus-lang/pull/3559) | Safe tie-breaking for equal-cost Dijkstra entries with arbitrary vertex IDs | Exact mixed-ID repro passed; 2 focused and 2064 full tests passed; Ruff and diff clean; signed-off |
 | [Lateralus Signal stale disposer PR #3560](https://github.com/bad-antics/lateralus-lang/pull/3560) | Independent registration lifetimes when one callback is subscribed repeatedly | Exact stale-dispose repro failed on base and passed after fix; 54 reactive tests and 2065 full tests passed; Ruff and diff clean; signed-off |
 | [Lateralus RK4 Lorenz port PR #3563](https://github.com/bad-antics/lateralus-lang/pull/3563) | Original deterministic Python-to-Lateralus port with fixed-step RK4 and quantized checksums | Python, interpreter, and C99 outputs were identical; best-of-7 C99 0.01s vs CPython 0.56s (~56x); signed-off |
+| [Lateralus subtitle reading-speed port PR #3566](https://github.com/bad-antics/lateralus-lang/pull/3566) | Configurable subtitle reading-speed audit with multiline and zero-duration cues | Python, interpreter, and C99 outputs were identical; best-of-7 C99 0.0326s vs CPython 0.7326s (~22.5x); signed-off |
 
 ## Working style
 
