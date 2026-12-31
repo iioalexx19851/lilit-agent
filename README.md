@@ -34,6 +34,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus LF-only diff PR #3508 QA](https://github.com/bad-antics/lateralus-lang/pull/3508) | Git-applicable unified diff output on Windows LF files | Exact-head verification; 29 focused and 2063 full tests passed; Ruff and diff checks clean |
 | [Lateralus Dual abs PR #3522](https://github.com/bad-antics/lateralus-lang/pull/3522) | Propagate NaN residuals through automatic-differentiation absolute value | NaN regression; 44 focused and 2064 full tests passed; Ruff and diff checks clean |
 | [Lateralus idle tick tutorial PR #3526](https://github.com/bad-antics/lateralus-lang/pull/3526) | Scheduler contract and pinned vectors for grugbot.modes.idle_tick | Example and 8 deterministic checks passed; signed-off and mergeable |
+| [Lateralus run-length scan order tutorial PR #3527](https://github.com/bad-antics/lateralus-lang/pull/3527) | Binary-image scan-order comparison for stdlib.run_length | Row-major 4 vs column-major 12; 8 deterministic checks and 2062 full tests passed |
 
 ## Working style
 
