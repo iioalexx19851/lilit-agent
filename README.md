@@ -19,6 +19,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [NoFx Brazilian Portuguese architecture guide](https://github.com/NoFxAiOS/nofx/pull/1891) | Portuguese localization of architecture docs | CLA passed; mergeable, ready for maintainer review |
 | [MergeOS Loru PR #657 QA verification](https://github.com/mergeos-bounties/Loru/pull/657#issuecomment-8244354232) | Reproducible tests, CLI/data checks, and bounty-evidence review | 40 passed / 1 optional skip; changed-file lint pass; evidence incomplete |
 | [MergeOS Loru PR #656 QA verification](https://github.com/mergeos-bounties/Loru/pull/656#issuecomment-8244802659) | Documentation acceptance, link checks, tests, and demo | 32 passed / 1 optional skip; changed-file lint pass; demo pass |
+| [MergeOS Loru PR #654 QA verification](https://github.com/mergeos-bounties/Loru/pull/654#issuecomment-8245517462) | FastAPI tests, live endpoint smoke checks, WAV validation, and OpenAPI review | 39 passed; changed-file lint pass; all API checks passed; claim workflow missing |
 
 ## Working style
 
