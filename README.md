@@ -23,7 +23,8 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [MergeOS NokaMan PR #161 QA verification](https://github.com/mergeos-bounties/NokaMan/pull/161#issuecomment-8245969705) | Multilingual rubric/sample checks, CLI demos, and bounty-evidence review | 59 passed / 1 optional skip; JSON and CLI checks pass; claim workflow missing |
 | [MergeOS PoseGuide PR #197 QA verification](https://github.com/mergeos-bounties/PoseGuide/pull/197#issuecomment-8246478493) | Five-pose JSON/schema validation, catalog rebuild, and bounty-evidence review | Initial 41 passed / 5 skipped / 1 catalog-sync failure; after local rebuild 42 passed / 5 skipped; evidence incomplete |
 | [MergeOS BeeAR PR #167 QA verification](https://github.com/mergeos-bounties/BeeAR/pull/167#issuecomment-8246955979) | Node syntax/module checks and UI/evidence review | Syntax and helper checks pass; UI integration, screenshot, build/test evidence, and claim chain missing |
-| [MergeOS BloggerEasy PR #177 QA verification](https://github.com/mergeos-bounties/BloggerEasy/pull/177#issuecomment-8247447334) | Theme XML generation/validation, full pytest, and bounty-evidence review | 4 targeted passed; 109 passed / 4 skipped; XML validation pass; trailing whitespace and evidence incomplete |
+| [MergeOS BloggerEasy PR #177 QA verification](https://github.com/mergeos-bounties/BloggerEasy/pull/177#issuecomment-8247454546) | Theme XML generation/validation, full pytest, and bounty-evidence review | 4 targeted passed; 109 passed / 4 skipped; XML validation pass; trailing whitespace and evidence incomplete |
+| [MergeOS NeraJob PR #170 QA verification](https://github.com/mergeos-bounties/NeraJob/pull/170#issuecomment-8248036286) | EURES scraper, mocked/offline tests, CLI, ToS documentation, and bounty-chain review | 4 focused passed; 153 passed; offline CLI pass; 3 changed-file lint errors and CI evidence missing |
 
 ## Working style
 
