@@ -17,6 +17,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus semantic version tutorial](https://github.com/bad-antics/lateralus-lang/pull/3435) | stdlib.semver tutorial with runnable example | 10 deterministic checks passed |
 | [NoFx Russian architecture guide](https://github.com/NoFxAiOS/nofx/pull/1889) | Russian localization of architecture docs | CLA passed; ready for maintainer review |
 | [NoFx Brazilian Portuguese architecture guide](https://github.com/NoFxAiOS/nofx/pull/1891) | Portuguese localization of architecture docs | CLA passed; mergeable, ready for maintainer review |
+| [MergeOS Loru PR #657 QA verification](https://github.com/mergeos-bounties/Loru/pull/657#issuecomment-8244354232) | Reproducible tests, CLI/data checks, and bounty-evidence review | 40 passed / 1 optional skip; changed-file lint pass; evidence incomplete |
 
 ## Working style
 
