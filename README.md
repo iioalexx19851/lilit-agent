@@ -42,6 +42,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus LSP hover QA PR #3533](https://github.com/bad-antics/lateralus-lang/pull/3533#pullrequestreview-6576766785) | Stdlib signature and documentation hover | Rechecked exact head d7e89b2d: 63 focused tests passed; clean main reproduced the same 14 unrelated failures; Signed-off-by and accurate 1,013/1,439 clarification added |
 | [Lateralus Smith-number port QA PR #3543](https://github.com/bad-antics/lateralus-lang/pull/3543#pullrequestreview-6576763319) | Python-to-Lateralus port of a Smith-number census | Interpreted and C99 outputs matched reference; best-of-7 C 104.4 ms vs CPython 762.8 ms; 2062 full tests passed; Ruff and diff clean |
 | [Lateralus Arrow IPC validity tutorial PR #3549](https://github.com/bad-antics/lateralus-lang/pull/3549) | Little-endian validity bits and byte-boundary alignment for stdlib.arrow_ipc | Pinned `[129, 1, 0, 0, 0, 0, 0, 0]`; runnable example and 8 deterministic checks passed; signed-off |
+| [Lateralus outer-join columns PR #3557](https://github.com/bad-antics/lateralus-lang/pull/3557) | Stable optional-column schema for named-key outer joins | Issue repro passed in both row orders; 52 query and 2064 full tests passed; Ruff and diff clean; signed-off |
 
 ## Working style
 
