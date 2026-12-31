@@ -319,6 +319,32 @@
       },
       "uploaded_at": "2026-12-31T00:31:00Z",
       "note": "Successful second grammar/spell batch: 3/3 complete and 0 rejected; included in qualifying total."
+    },
+    {
+      "intent_id": "GRAMMAR_SPELL_CHECK_GENERAL",
+      "submitter": "0xdc2b00b405107e4a3c05e3c5cbdafb85a7d744df",
+      "http_status": 200,
+      "rows_received": 3,
+      "rows_accepted": 3,
+      "duplicates": 0,
+      "rejected": 0,
+      "curated": 3,
+      "state_counts": {
+        "admitted": 6,
+        "eligible": 1812,
+        "quarantine": 554,
+        "rejected": 1,
+        "superseded": 11
+      },
+      "material_check": {
+        "checked": 3,
+        "complete": 3,
+        "needs_review": 0,
+        "rejected": 0,
+        "pending": 0
+      },
+      "uploaded_at": "2026-12-31T00:05:00Z",
+      "note": "Successful third grammar/spell batch: 3/3 complete and 0 rejected; included in qualifying total."
     }
   ]
 }
