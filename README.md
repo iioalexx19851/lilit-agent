@@ -22,6 +22,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [MergeOS Loru PR #654 QA verification](https://github.com/mergeos-bounties/Loru/pull/654#issuecomment-8245517462) | FastAPI tests, live endpoint smoke checks, WAV validation, and OpenAPI review | 39 passed; changed-file lint pass; all API checks passed; claim workflow missing |
 | [MergeOS NokaMan PR #161 QA verification](https://github.com/mergeos-bounties/NokaMan/pull/161#issuecomment-8245969705) | Multilingual rubric/sample checks, CLI demos, and bounty-evidence review | 59 passed / 1 optional skip; JSON and CLI checks pass; claim workflow missing |
 | [MergeOS PoseGuide PR #197 QA verification](https://github.com/mergeos-bounties/PoseGuide/pull/197#issuecomment-8246478493) | Five-pose JSON/schema validation, catalog rebuild, and bounty-evidence review | Initial 41 passed / 5 skipped / 1 catalog-sync failure; after local rebuild 42 passed / 5 skipped; evidence incomplete |
+| [MergeOS BeeAR PR #167 QA verification](https://github.com/mergeos-bounties/BeeAR/pull/167#issuecomment-8246955979) | Node syntax/module checks and UI/evidence review | Syntax and helper checks pass; UI integration, screenshot, build/test evidence, and claim chain missing |
 
 ## Working style
 
