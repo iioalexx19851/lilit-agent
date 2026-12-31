@@ -29,6 +29,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus ltlcfg PR #3489 QA](https://github.com/bad-antics/lateralus-lang/pull/3489#pullrequestreview-6572359621) | List-string quote round-trip parser fix and regression review | Base mangling reproduced; exact config round-trip fixed; 4 focused, 33 parser-focused and 2066 full tests passed; lint and diff clean; approved |
 | [Lateralus formatter diff PR #3499](https://github.com/bad-antics/lateralus-lang/pull/3499) | Git-compatible diff line counting for universal line separators | Minimal Git apply failure reproduced and fixed; 33 formatter and 2067 full tests passed; Ruff and diff checks clean |
 | [Lateralus C list backend PR #3511](https://github.com/bad-antics/lateralus-lang/pull/3511) | Valid C type mapping and boxed-value return coercion | GCC unknown type reproduced and fixed; 1 focused, 75 backend and 2063 full tests passed; Ruff and diff checks clean |
+| [Lateralus profiler labels PR #3515](https://github.com/bad-antics/lateralus-lang/pull/3515) | Preserved CPU/GPU function labels and aligned profiler summary columns | Issue collision reproduced and fixed; 19 focused and 2063 full tests passed; Ruff and diff checks clean |
 
 ## Working style
 
