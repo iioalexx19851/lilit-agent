@@ -15,6 +15,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 |---|---|---|
 | [Lateralus Euler-totient port](https://github.com/bad-antics/lateralus-lang/pull/3567) | Summatory Euler totient Python-to-Lateralus port | Python, interpreter, and C99 outputs matched |
 | [Lateralus amicable-pairs port](https://github.com/bad-antics/lateralus-lang/pull/3572) | All amicable pairs through 10000 | Python, interpreter, and C99 outputs matched; 2062 tests passed |
+| [Lateralus cancel-token re-entry QA PR #3553](https://github.com/bad-antics/lateralus-lang/pull/3553#pullrequestreview) | Safe late-callback invocation without holding the token lock | Two re-entry tests failed on base; 3 focused and 2065 full tests passed; Ruff and diff clean |
 | [Lateralus Arrow IPC tutorial](https://github.com/bad-antics/lateralus-lang/pull/3432) | Framing tutorial for stdlib.arrow_ipc | 8/8 local checks passed |
 | [Lateralus semantic version tutorial](https://github.com/bad-antics/lateralus-lang/pull/3435) | stdlib.semver tutorial with runnable example | 10 deterministic checks passed |
 | [NoFx Russian architecture guide](https://github.com/NoFxAiOS/nofx/pull/1889) | Russian localization of architecture docs | CLA passed; ready for maintainer review |
