@@ -35,6 +35,8 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus Dual abs PR #3522](https://github.com/bad-antics/lateralus-lang/pull/3522) | Propagate NaN residuals through automatic-differentiation absolute value | NaN regression; 44 focused and 2064 full tests passed; Ruff and diff checks clean |
 | [Lateralus idle tick tutorial PR #3526](https://github.com/bad-antics/lateralus-lang/pull/3526) | Scheduler contract and pinned vectors for grugbot.modes.idle_tick | Example and 8 deterministic checks passed; signed-off and mergeable |
 | [Lateralus run-length scan order tutorial PR #3527](https://github.com/bad-antics/lateralus-lang/pull/3527) | Binary-image scan-order comparison for stdlib.run_length | Row-major 4 vs column-major 12; 8 deterministic checks and 2062 full tests passed |
+| [Lateralus CSV double-booking tutorial PR #3539](https://github.com/bad-antics/lateralus-lang/pull/3539) | Quoted-field safety and repeat scan versus double booking for stdlib.csv | Issue pinned vector yields one conflict at data row 4; 8 deterministic checks and 2062 full tests passed |
+| [Lateralus CSV double-booking tutorial PR #3539](https://github.com/bad-antics/lateralus-lang/pull/3539) | Quoted-field safety and repeat scan versus double booking for stdlib.csv | Issue pinned vector yields one conflict at data row 4; 8 deterministic checks and 2062 full tests passed |
 | [Lateralus signals correlate PR #3537](https://github.com/bad-antics/lateralus-lang/pull/3537) | Full-length cross-correlation lags for signals of unequal lengths | Base loss/IndexError reproduced; 5 focused and 2067 full tests passed; Ruff and diff checks clean |
 
 ## Working style
