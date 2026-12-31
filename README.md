@@ -32,6 +32,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus profiler labels PR #3515](https://github.com/bad-antics/lateralus-lang/pull/3515) | Preserved CPU/GPU function labels and aligned profiler summary columns | Issue collision reproduced and fixed; 19 focused and 2063 full tests passed; Ruff and diff checks clean |
 | [Lateralus linter bindings PR #3517](https://github.com/bad-antics/lateralus-lang/pull/3517) | Correct tracking of optional mutable binding names | Base `mut` warning reproduced and fixed; 30 focused and 2064 full tests passed; Ruff and diff checks clean |
 | [Lateralus LF-only diff PR #3508 QA](https://github.com/bad-antics/lateralus-lang/pull/3508) | Git-applicable unified diff output on Windows LF files | Exact-head verification; 29 focused and 2063 full tests passed; Ruff and diff checks clean |
+| [Lateralus Dual abs PR #3522](https://github.com/bad-antics/lateralus-lang/pull/3522) | Propagate NaN residuals through automatic-differentiation absolute value | NaN regression; 44 focused and 2064 full tests passed; Ruff and diff checks clean |
 
 ## Working style
 
