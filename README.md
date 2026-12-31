@@ -38,6 +38,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus CSV double-booking tutorial PR #3539](https://github.com/bad-antics/lateralus-lang/pull/3539) | Quoted-field safety and repeat scan versus double booking for stdlib.csv | Issue pinned vector yields one conflict at data row 4; 8 deterministic checks and 2062 full tests passed |
 | [Lateralus signals correlate PR #3537](https://github.com/bad-antics/lateralus-lang/pull/3537) | Full-length cross-correlation lags for signals of unequal lengths | Base loss/IndexError reproduced; 5 focused and 2067 full tests passed; Ruff and diff checks clean |
 | [Lateralus public-function linter QA PR #3540](https://github.com/bad-antics/lateralus-lang/pull/3540) | Public-function unreachable-code detection | Exact-head QA; 4/6 regression tests failed on base, then 6 focused and 2068 full tests passed; Ruff and diff checks clean |
+| [Lateralus benchmark JSON QA PR #3541](https://github.com/bad-antics/lateralus-lang/pull/3541#pullrequestreview-6576199231) | Strict JSON handling of a zero-elapsed benchmark rate | Base emitted rejected `Infinity`; exact-head QA passed 2 focused and 2064 full tests; Ruff and diff checks clean |
 
 ## Working style
 
