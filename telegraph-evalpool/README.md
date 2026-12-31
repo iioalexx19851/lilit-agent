@@ -8,7 +8,7 @@ Node: `https://devnode.telegraphprotocol.com`; upload signatures used Sepolia ch
 | Intent | Rows uploaded | Material check | Current pool state after upload |
 |---|---:|---|---|
 | `CODE_REVIEW_GENERAL` | 6 | 6 complete (successful qualifying rows) | latest successful state: 5 admitted, 0 rejected |
-| `GRAMMAR_SPELL_CHECK_GENERAL` | 13 | 13 complete | latest successful state: 4 admitted |
+| `GRAMMAR_SPELL_CHECK_GENERAL` | 16 | 16 complete | latest successful state: 3 admitted |
 | `ONCHAIN_METRIC_VERIFY_GENERAL` | 6 | 6 complete | latest state: 1720 eligible, 843 quarantine, 199 rejected, 109 superseded |
 | `SMART_CONTRACT_AUDIT_GENERAL` | 3 | 3 complete | 3 admitted |
 | `WASH_TRADING_DETECTION_GENERAL` | 3 | 3 complete | 3 admitted |
@@ -20,7 +20,7 @@ A separate 3-row category/sentiment experiment was rejected or held by material 
 
 ## Reproducibility
 
-- Row payloads are stored in JSONL, including [`code_review_general.jsonl`](code_review_general.jsonl), [`grammar_spell_check_general.jsonl`](grammar_spell_check_general.jsonl), grammar batches 2–5 ([batch 2](grammar_spell_check_general_batch2.jsonl), [batch 3](grammar_spell_check_general_batch3.jsonl), [batch 4](grammar_spell_check_general_batch4.jsonl), [batch 5](grammar_spell_check_general_batch5.jsonl)), the second on-chain batch [`onchain_metric_verify_general_batch2.jsonl`](onchain_metric_verify_general_batch2.jsonl) and the successful code-review replacement [`code_review_general_batch4.jsonl`](code_review_general_batch4.jsonl).
+- Row payloads are stored in JSONL, including [`code_review_general.jsonl`](code_review_general.jsonl), [`grammar_spell_check_general.jsonl`](grammar_spell_check_general.jsonl), grammar batches 2–6 ([batch 2](grammar_spell_check_general_batch2.jsonl), [batch 3](grammar_spell_check_general_batch3.jsonl), [batch 4](grammar_spell_check_general_batch4.jsonl), [batch 5](grammar_spell_check_general_batch5.jsonl), [batch 6](grammar_spell_check_general_batch6.jsonl)), the second on-chain batch [`onchain_metric_verify_general_batch2.jsonl`](onchain_metric_verify_general_batch2.jsonl) and the successful code-review replacement [`code_review_general_batch4.jsonl`](code_review_general_batch4.jsonl).
 - Machine-readable upload statuses are in [`receipts.json`](receipts.json).
 - For every upload, the body SHA-256, fresh nonce, intent ID, and chain ID were combined into the five-line Telegraph submission message and signed with an EIP-191 `personal_sign` digest.
 - Source URLs were checked manually; prompts contain supplied inputs without leaking the requested answer; critical truth facts appear early.
@@ -34,7 +34,7 @@ Six Ethereum historical native-balance/nonce rows use `eth_getBalance` and `eth_
 - The Ethereum snapshots remain reproducible by exact block and public RPC endpoint.
 - Smart-contract audit rows use public Solidity security documentation and concise vulnerable/safe code patterns.
 - Wash-trading rows name a token, pool or wallets in each prompt; subject-identified replacement rows are counted, while the first upload with two held rows is documented in receipts and excluded from the qualifying total.
-- The qualifying accepted/complete total is now 31 rows across five intents; this counts only rows whose material check was `complete`. It excludes the documented TEXT_CLASSIFICATION, first WASH_TRADING, CRYPTO_TRANSFER, transaction-field ONCHAIN_METRIC and held CODE_REVIEW experiments. For the grammar/spell intent, batch 4 contributed one complete row and its two held rows remain excluded.
+- The qualifying accepted/complete total is now 34 rows across five intents; this counts only rows whose material check was `complete`. It excludes the documented TEXT_CLASSIFICATION, first WASH_TRADING, CRYPTO_TRANSFER, transaction-field ONCHAIN_METRIC and held CODE_REVIEW experiments. For the grammar/spell intent, batch 4 contributed one complete row and its two held rows remain excluded; batch 6 passed 3/3 with explicitly requested zero-based offsets.
 
 ## Failed experiments retained
 
