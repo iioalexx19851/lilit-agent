@@ -20,6 +20,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [MergeOS Loru PR #657 QA verification](https://github.com/mergeos-bounties/Loru/pull/657#issuecomment-8244354232) | Reproducible tests, CLI/data checks, and bounty-evidence review | 40 passed / 1 optional skip; changed-file lint pass; evidence incomplete |
 | [MergeOS Loru PR #656 QA verification](https://github.com/mergeos-bounties/Loru/pull/656#issuecomment-8244802659) | Documentation acceptance, link checks, tests, and demo | 32 passed / 1 optional skip; changed-file lint pass; demo pass |
 | [MergeOS Loru PR #654 QA verification](https://github.com/mergeos-bounties/Loru/pull/654#issuecomment-8245517462) | FastAPI tests, live endpoint smoke checks, WAV validation, and OpenAPI review | 39 passed; changed-file lint pass; all API checks passed; claim workflow missing |
+| [MergeOS NokaMan PR #161 QA verification](https://github.com/mergeos-bounties/NokaMan/pull/161#issuecomment-8245969705) | Multilingual rubric/sample checks, CLI demos, and bounty-evidence review | 59 passed / 1 optional skip; JSON and CLI checks pass; claim workflow missing |
 
 ## Working style
 
