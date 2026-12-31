@@ -43,3 +43,7 @@ Six Ethereum historical native-balance/nonce rows use `eth_getBalance` and `eth_
 
 - A 3-row `CRYPTO_TRANSFER_VERIFY_GENERAL` upload was accepted by bytes but held because the material checker could not confirm transaction existence from the prompt alone.
 - A 3-row transaction-field `ONCHAIN_METRIC_VERIFY_GENERAL` upload was rejected as out-of-scope because the intent expects an address balance/nonce at a block.
+
+## Official Season II Part 2 submission
+
+On 2026-12-31, 30 qualifying row hashes with official status `eligible` or `admitted` were submitted through the authenticated Anjoman Part 2 eval-submission endpoint. The API result was 30 `created`, 0 `alreadyMine`, 0 `takenByOther`, and 0 `notOwned`. Quarantine and rejected rows were not submitted. The common contribution evidence points to public commit `754d0f5`; it also records the free `telegraph_find_intents` availability checks in [`mcp_intent_lookup.json`](mcp_intent_lookup.json). No secrets are included in this repository.
