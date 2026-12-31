@@ -27,6 +27,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [MergeOS NeraJob PR #170 QA verification](https://github.com/mergeos-bounties/NeraJob/pull/170#issuecomment-8248036286) | EURES scraper, mocked/offline tests, CLI, ToS documentation, and bounty-chain review | 4 focused passed; 153 passed; offline CLI pass; 3 changed-file lint errors and CI evidence missing |
 | [Lateralus Vector.dot PR #3482 QA](https://github.com/bad-antics/lateralus-lang/pull/3482#pullrequestreview-6572171192) | Float-cancellation bug fix, exact-recompute path, and regression review | Base NaN reproduced; patch 6.0 both orders; 43 focused and 2063 full tests passed; request changes for missing signed-off commit |
 | [Lateralus ltlcfg PR #3489 QA](https://github.com/bad-antics/lateralus-lang/pull/3489#pullrequestreview-6572359621) | List-string quote round-trip parser fix and regression review | Base mangling reproduced; exact config round-trip fixed; 4 focused, 33 parser-focused and 2066 full tests passed; lint and diff clean; approved |
+| [Lateralus formatter diff PR #3499](https://github.com/bad-antics/lateralus-lang/pull/3499) | Git-compatible diff line counting for universal line separators | Minimal Git apply failure reproduced and fixed; 33 formatter and 2067 full tests passed; Ruff and diff checks clean |
 
 ## Working style
 
