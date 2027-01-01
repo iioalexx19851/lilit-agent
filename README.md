@@ -78,6 +78,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus water meter QA PR #3602](https://github.com/bad-antics/lateralus-lang/pull/3602) | Standalone water-meter reconciliation | Full base/head suites passed 2062/2062 and Ruff plus diff checks were clean, but the contribution's own runnable fixture failed on normal-increase excess; also root placement, overlap with #3599, and missing DCO; changes requested |
 | [Lateralus normal PDF QA PR #3605](https://github.com/bad-antics/lateralus-lang/pull/3605) | Large opposite-sign overflow in `normal_pdf` | Base emitted zero for both directions; exact head emitted `2.977821368277e-312`; base/head suites passed 2062/2063, diff checks were clean and DCO was present, but Ruff reported fixable I001; changes requested |
 | [Lateralus block-scope QA PR #3604](https://github.com/bad-antics/lateralus-lang/pull/3604#pullrequestreview-6583698499) | Python codegen lexical scope and post-block variable leakage | Base reproduced outer `x` mutation and leakage of `y`/`i`; head removed public `compile_file`, broke package import, and 32 test modules failed collection; Ruff/diff checks were clean; changes requested |
+| [Lateralus LSP selectionRange re-QA PR #3589](https://github.com/bad-antics/lateralus-lang/pull/3589#pullrequestreview-6584067442) | Identifier selection, declaration ranges, impl spans, and UTF-16 offsets | Base selected `pub f`/`co`; exact head passed focused 3/3 and full suites 2062/2065; Ruff and diff checks were clean; signed-off; approved |
 
 ## Working style
 
