@@ -59,6 +59,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus Bellman-Ford QA PR #3534](https://github.com/bad-antics/lateralus-lang/pull/3534#pullrequestreview-6580733955) | Undirected-edge relaxation and negative-cycle checks in both directions | Base left reverse source-to-A at `inf`; head returned `A=3.0`; 2062 tests, Ruff, and diff checks passed; requested Signed-off-by |
 | [Lateralus flat_map completion QA PR #3532](https://github.com/bad-antics/lateralus-lang/pull/3532#pullrequestreview-6580999400) | Deferred output completion until every inner observable finishes | Base completed early; head waited and passed 2063 tests, Ruff, and diff checks; requested scope split and Signed-off-by |
 | [Lateralus Vector.dot overflow QA PR #3481](https://github.com/bad-antics/lateralus-lang/pull/3481) | Finite residual after cancelling large opposite dot-product terms | Base returned `NaN` at exponent 512; head returned `6.0`; 2064 tests and diff checks passed; requested Ruff and Signed-off-by fixes |
+| [Lateralus const-int string QA PR #3531](https://github.com/bad-antics/lateralus-lang/pull/3531#pullrequestreview-6581121885) | C99 backend handling of `N as str` for a top-level integer constant | Exact issue reproducer compiled on head but failed on base; head passed 2063 tests; test did not cover issue syntax, and Ruff plus Signed-off-by remained |
 
 ## Working style
 
