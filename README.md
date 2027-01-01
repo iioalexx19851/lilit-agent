@@ -79,6 +79,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus normal PDF QA PR #3605](https://github.com/bad-antics/lateralus-lang/pull/3605) | Large opposite-sign overflow in `normal_pdf` | Base emitted zero for both directions; exact head emitted `2.977821368277e-312`; base/head suites passed 2062/2063, diff checks were clean and DCO was present, but Ruff reported fixable I001; changes requested |
 | [Lateralus block-scope QA PR #3604](https://github.com/bad-antics/lateralus-lang/pull/3604#pullrequestreview-6583698499) | Python codegen lexical scope and post-block variable leakage | Base reproduced outer `x` mutation and leakage of `y`/`i`; head removed public `compile_file`, broke package import, and 32 test modules failed collection; Ruff/diff checks were clean; changes requested |
 | [Lateralus LSP selectionRange re-QA PR #3589](https://github.com/bad-antics/lateralus-lang/pull/3589#pullrequestreview-6584067442) | Identifier selection, declaration ranges, impl spans, and UTF-16 offsets | Base selected `pub f`/`co`; exact head passed focused 3/3 and full suites 2062/2065; Ruff and diff checks were clean; signed-off; approved |
+| [Lateralus normal PDF re-QA PR #3605](https://github.com/bad-antics/lateralus-lang/pull/3605#pullrequestreview-6584257632) | Large opposite-sign overflow in `normal_pdf` | Base emitted zero in both directions; exact head emitted `2.977821368277e-312`; base/head suites passed 2062/2063; Ruff, diff checks, and DCO were clean; approved |
 
 ## Working style
 
