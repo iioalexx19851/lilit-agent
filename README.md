@@ -68,6 +68,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus linear-regression overflow QA PR #3591](https://github.com/bad-antics/lateralus-lang/pull/3591#pullrequestreview-6582057575) | Large-coordinate least-squares overflow from duplicated observations | Base duplicated fit returned zero slope; head preserved the exact slope; 2063 tests, Ruff, and diff checks passed |
 | [Lateralus min/max empty-index QA PR #3593](https://github.com/bad-antics/lateralus-lang/pull/3593#pullrequestreview-6582212106) | Python backend divergence for `find_min_index([])` and `find_max_index([])` | Base returned `-1 -1`; head returned `0 0`; base/head full suites passed 2062/2072 and Ruff plus Signed-off-by remained |
 | [Lateralus playground comment formatting QA PR #3592](https://github.com/bad-antics/lateralus-lang/pull/3592#issuecomment-8277765340) | Web playground formatter false indentation after comments ending in `{`, `[`, or `(` | Base produced 8/4-space false indentation; exact extracted `formatCode` stayed unchanged on head; base/head full suites passed 2062 each; Signed-off-by present |
+| [Lateralus nested docs navigation re-QA PR #3574](https://github.com/bad-antics/lateralus-lang/pull/3574#pullrequestreview-6582538172) | Root navigation resolution from one-level and two-level documentation pages | Both nested cases failed on base and passed on signed/lint-clean head; full suites passed 2062/2063; Ruff and diff checks passed |
 
 ## Working style
 
