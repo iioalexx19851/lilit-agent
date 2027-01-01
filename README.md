@@ -14,6 +14,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | Contribution | Scope | Verification |
 |---|---|---|
 | [Lateralus RK4 Lorenz port](https://github.com/bad-antics/lateralus-lang/pull/3563) | Python-to-Lateralus fixed-step RK4 Lorenz simulation with integer checksum | Python, interpreter, and C99 outputs matched; best-of-seven C99 0.01s vs Python 0.56s; claim log added |
+| [Lateralus factorions port QA PR #3627](https://github.com/bad-antics/lateralus-lang/pull/3627#pullrequestreview) | Idiomatic factorions Python-to-Lateralus port | Interpreter and C99 outputs matched reference; 2062/2062 full tests passed on base and head; Ruff and diff clean |
 | [Lateralus Euler-totient port](https://github.com/bad-antics/lateralus-lang/pull/3567) | Summatory Euler totient Python-to-Lateralus port | Python, interpreter, and C99 outputs matched |
 | [Lateralus amicable-pairs port](https://github.com/bad-antics/lateralus-lang/pull/3572) | All amicable pairs through 10000 | Python, interpreter, and C99 outputs matched; 2062 tests passed |
 | [Lateralus cancel-token re-entry QA PR #3553](https://github.com/bad-antics/lateralus-lang/pull/3553#pullrequestreview) | Safe late-callback invocation without holding the token lock | Two re-entry tests failed on base; 3 focused and 2065 full tests passed; Ruff and diff clean |
