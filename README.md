@@ -81,6 +81,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus LSP selectionRange re-QA PR #3589](https://github.com/bad-antics/lateralus-lang/pull/3589#pullrequestreview-6584067442) | Identifier selection, declaration ranges, impl spans, and UTF-16 offsets | Base selected `pub f`/`co`; exact head passed focused 3/3 and full suites 2062/2065; Ruff and diff checks were clean; signed-off; approved |
 | [Lateralus normal PDF re-QA PR #3605](https://github.com/bad-antics/lateralus-lang/pull/3605#pullrequestreview-6584257632) | Large opposite-sign overflow in `normal_pdf` | Base emitted zero in both directions; exact head emitted `2.977821368277e-312`; base/head suites passed 2062/2063; Ruff, diff checks, and DCO were clean; approved |
 | [Lateralus bloom tutorial QA PR #3616](https://github.com/bad-antics/lateralus-lang/pull/3616#pullrequestreview-6584668760) | Bloom-filter deduplication tutorial and pinned vectors | Base/head suites passed 2062/2062 and diff checks were clean, but Python and C99 paths failed on unresolved Bloom imports and the commit lacked Signed-off-by; changes requested |
+| [Lateralus test-runner exit QA PR #3617](https://github.com/bad-antics/lateralus-lang/pull/3617#pullrequestreview-6584863623) | Wrapper success when a pytest subprocess fails to start | Base exited 0 despite `status: failed`; head propagated failure and exited 1; base/head suites passed 2062/2062, Ruff and diff checks were clean, DCO present; approved |
 
 ## Working style
 
