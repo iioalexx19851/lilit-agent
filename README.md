@@ -65,6 +65,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus consistent-hash tutorial QA PR #3494](https://github.com/bad-antics/lateralus-lang/pull/3494#pullrequestreview-6581707552) | Pinned FNV/ring vectors and runnable consistent-hash example | Static check passed and 2062 tests passed, but Python execution raised `NameError` and C99 compilation failed on the unresolved module; requested changes |
 | [Lateralus bloom tutorial QA PR #3496](https://github.com/bad-antics/lateralus-lang/pull/3496#pullrequestreview-6581867573) | Double-hashing Bloom-filter tutorial and runnable example | Static checks and 2062 tests passed, but Python execution raised `NameError` and C99 compilation failed on the unresolved module; requested changes |
 | [Lateralus C bool operators QA PR #3530](https://github.com/bad-antics/lateralus-lang/pull/3530#pullrequestreview-6581266991) | C99 inference for symbolic `&&` and `||` in bool conditions | Base emitted invalid `ltl_unbox_bool`; head compiled and printed `yes`; 2063 tests and diff checks passed; Ruff errors and Signed-off-by remained |
+| [Lateralus linear-regression overflow QA PR #3591](https://github.com/bad-antics/lateralus-lang/pull/3591#pullrequestreview-6582057575) | Large-coordinate least-squares overflow from duplicated observations | Base duplicated fit returned zero slope; head preserved the exact slope; 2063 tests, Ruff, and diff checks passed |
 
 ## Working style
 
