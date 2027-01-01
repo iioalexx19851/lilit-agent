@@ -75,6 +75,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus water-meter reconciliation QA PR #3599](https://github.com/bad-antics/lateralus-lang/pull/3599#pullrequestreview-6582859097) | Counter wraps, per-interval allowance, and meter replacement baseline | Python, interpreter, and C99 printed 2000/9000000/8989200/2000/4500000/4494600; 2062 tests, Ruff, and diff checks passed; commits remained unsigned |
 | [Lateralus Bellman-Ford re-QA PR #3534](https://github.com/bad-antics/lateralus-lang/pull/3534#pullrequestreview-6583063232) | Undirected-edge relaxation in both directions | Signed replacement tree was identical to the functionally QAed head; exact-head full suite passed 2062 tests and diff checks were clean; approved |
 | [Lateralus LQL tab operators QA PR #3603](https://github.com/bad-antics/lateralus-lang/pull/3603#pullrequestreview-6583220049) | Tab-separated `AND` and `OR` in LQL filters | Base silently returned no rows for tab-delimited operators; head matched space behavior; base/head suites passed 2062/2063 and Ruff plus diff checks were clean; approved |
+| [Lateralus water meter QA PR #3602](https://github.com/bad-antics/lateralus-lang/pull/3602) | Standalone water-meter reconciliation | Full base/head suites passed 2062/2062 and Ruff plus diff checks were clean, but the contribution's own runnable fixture failed on normal-increase excess; also root placement, overlap with #3599, and missing DCO; changes requested |
 
 ## Working style
 
