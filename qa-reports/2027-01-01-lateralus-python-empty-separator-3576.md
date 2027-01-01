@@ -2,8 +2,8 @@
 
 - PR: https://github.com/bad-antics/lateralus-lang/pull/3576
 - Base: 68afa7d90e614d7f874b996aabe3377608a824e0
-- Head: aa1e5c0335605fc4ba6606444d97a7be6ea832ee
-- Decision: CHANGES_REQUESTED (missing Signed-off-by only)
+- Head: 684b7ee5a6a4244b9b0acfbd95f505245bb087eb
+- Decision: APPROVED (re-review after Signed-off-by)
 
 ## Reproduction and checks
 - Copied only the PR regression into a base worktree at exact base 68afa7d.
@@ -13,7 +13,7 @@
 - Full pytest: 2063 passed.
 - Ruff 0.17.8: all checks passed.
 - `git diff --check`: clean.
-- Signed-off-by: missing.
+- Signed-off-by: present.
 
 ## Outcome
-The Python backend now maps an empty separator to Unicode character iteration, preserving `str_reverse` for ASCII, Unicode, and empty inputs. A factual CHANGES_REQUESTED review was posted solely to require a signed-off commit before approval.
+The Python backend maps an empty separator to Unicode character iteration, preserving `str_reverse` for ASCII, Unicode, and empty inputs. The author signed the replacement commit; re-review was posted at the exact new head.
