@@ -66,6 +66,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus bloom tutorial QA PR #3496](https://github.com/bad-antics/lateralus-lang/pull/3496#pullrequestreview-6581867573) | Double-hashing Bloom-filter tutorial and runnable example | Static checks and 2062 tests passed, but Python execution raised `NameError` and C99 compilation failed on the unresolved module; requested changes |
 | [Lateralus C bool operators QA PR #3530](https://github.com/bad-antics/lateralus-lang/pull/3530#pullrequestreview-6581266991) | C99 inference for symbolic `&&` and `||` in bool conditions | Base emitted invalid `ltl_unbox_bool`; head compiled and printed `yes`; 2063 tests and diff checks passed; Ruff errors and Signed-off-by remained |
 | [Lateralus linear-regression overflow QA PR #3591](https://github.com/bad-antics/lateralus-lang/pull/3591#pullrequestreview-6582057575) | Large-coordinate least-squares overflow from duplicated observations | Base duplicated fit returned zero slope; head preserved the exact slope; 2063 tests, Ruff, and diff checks passed |
+| [Lateralus min/max empty-index QA PR #3593](https://github.com/bad-antics/lateralus-lang/pull/3593#pullrequestreview-6582212106) | Python backend divergence for `find_min_index([])` and `find_max_index([])` | Base returned `-1 -1`; head returned `0 0`; base/head full suites passed 2062/2072 and Ruff plus Signed-off-by remained |
 
 ## Working style
 
