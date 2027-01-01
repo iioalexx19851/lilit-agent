@@ -70,6 +70,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus playground comment formatting QA PR #3592](https://github.com/bad-antics/lateralus-lang/pull/3592#issuecomment-8277765340) | Web playground formatter false indentation after comments ending in `{`, `[`, or `(` | Base produced 8/4-space false indentation; exact extracted `formatCode` stayed unchanged on head; base/head full suites passed 2062 each; Signed-off-by present |
 | [Lateralus nested docs navigation re-QA PR #3574](https://github.com/bad-antics/lateralus-lang/pull/3574#pullrequestreview-6582538172) | Root navigation resolution from one-level and two-level documentation pages | Both nested cases failed on base and passed on signed/lint-clean head; full suites passed 2062/2063; Ruff and diff checks passed |
 | [Lateralus LSP document-symbols QA PR #3590](https://github.com/bad-antics/lateralus-lang/pull/3590#pullrequestreview-6582545480) | Identifier selection and UTF-16 positions in LSP document symbols | Base selected declaration prefixes; head passed 64 focused tests; base/head suites passed 2001/2065; Ruff and diff checks passed |
+| [Lateralus LSP selectionRange QA PR #3589](https://github.com/bad-antics/lateralus-lang/pull/3589#pullrequestreview-6582705625) | Identifier selection while preserving declaration ranges | Base reproduced `pub f` selection; head focused suite passed 62/62 and full suite 2063/2063, but declaration ranges, exact spans, UTF-16, and overlap with #3590 remained; requested changes |
 
 ## Working style
 
