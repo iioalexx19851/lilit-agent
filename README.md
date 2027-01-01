@@ -56,6 +56,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus buffer reentrant QA PR #3547](https://github.com/bad-antics/lateralus-lang/pull/3547#pullrequestreview-6580593333) | Observable.buffer reentrant emit and completion safety | Base emitted stale/duplicate batches; head emitted `[[1,2],[30,3]]` and one flush; 2066 tests, Ruff, and diff checks passed |
 | [Lateralus compress tutorial QA PR #3551](https://github.com/bad-antics/lateralus-lang/pull/3551#pullrequestreview-6580139318) | stdlib.compress RLE documentation with runnable examples | Exact-head QA independently confirmed pinned vectors; 2062 tests, Ruff, and diff checks passed; approved with C-backend limitation noted |
 | [Lateralus Python empty-separator QA PR #3576](https://github.com/bad-antics/lateralus-lang/pull/3576#pullrequestreview-6580449733) | Safe `str_split` behavior and `str_reverse` with an empty separator | Base reproduced `ValueError`; head passed ASCII/Unicode/empty outputs, 2063 tests, Ruff, and diff checks; requested Signed-off-by |
+| [Lateralus Bellman-Ford QA PR #3534](https://github.com/bad-antics/lateralus-lang/pull/3534#pullrequestreview-6580733955) | Undirected-edge relaxation and negative-cycle checks in both directions | Base left reverse source-to-A at `inf`; head returned `A=3.0`; 2062 tests, Ruff, and diff checks passed; requested Signed-off-by |
 
 ## Working style
 
