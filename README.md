@@ -74,6 +74,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus truck detention QA PR #3595](https://github.com/bad-antics/lateralus-lang/pull/3595#pullrequestreview-6582717282) | Grace-period and started-block billing for 29,161 truck visits | Python and C99 outputs matched 29161/19950/121230; interpreter emitted failure case 4 because `/` was floating-point division and failures exited zero; 2062 tests and lint checks passed; requested changes |
 | [Lateralus water-meter reconciliation QA PR #3599](https://github.com/bad-antics/lateralus-lang/pull/3599#pullrequestreview-6582859097) | Counter wraps, per-interval allowance, and meter replacement baseline | Python, interpreter, and C99 printed 2000/9000000/8989200/2000/4500000/4494600; 2062 tests, Ruff, and diff checks passed; commits remained unsigned |
 | [Lateralus Bellman-Ford re-QA PR #3534](https://github.com/bad-antics/lateralus-lang/pull/3534#pullrequestreview-6583063232) | Undirected-edge relaxation in both directions | Signed replacement tree was identical to the functionally QAed head; exact-head full suite passed 2062 tests and diff checks were clean; approved |
+| [Lateralus LQL tab operators QA PR #3603](https://github.com/bad-antics/lateralus-lang/pull/3603#pullrequestreview-6583220049) | Tab-separated `AND` and `OR` in LQL filters | Base silently returned no rows for tab-delimited operators; head matched space behavior; base/head suites passed 2062/2063 and Ruff plus diff checks were clean; approved |
 
 ## Working style
 
