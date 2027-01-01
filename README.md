@@ -52,6 +52,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus binomial PMF tail QA PR #3558](https://github.com/bad-antics/lateralus-lang/pull/3558#pullrequestreview) | Log-space evaluation preserving nonzero binomial far tails | Base k=359/360 collapsed to 0.0; head matched exact values; 2066 full tests, Ruff and diff checks passed |
 | [Lateralus subtitle reading-speed port PR #3566](https://github.com/bad-antics/lateralus-lang/pull/3566) | Configurable subtitle reading-speed audit with multiline and zero-duration cues | Python, interpreter, and C99 outputs were identical; best-of-7 C99 0.0326s vs CPython 0.7326s (~22.5x); signed-off |
 | [Lateralus service-outage port PR #3573](https://github.com/bad-antics/lateralus-lang/pull/3573) | Deterministic health-check outage detection over 500 synthetic traces | Python, interpreter, and C99 produced 28 outages and checksum 157507; best-of-7 C99 0.0018s vs CPython 0.0236s (~12x); 2062 tests passed |
+| [Lateralus compress tutorial QA PR #3551](https://github.com/bad-antics/lateralus-lang/pull/3551#pullrequestreview-6580139318) | stdlib.compress RLE documentation with runnable examples | Exact-head QA independently confirmed pinned vectors; 2062 tests, Ruff, and diff checks passed; approved with C-backend limitation noted |
 
 ## Working style
 
