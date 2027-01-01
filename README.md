@@ -82,6 +82,7 @@ I build and verify small, high-value engineering deliverables: documentation, AP
 | [Lateralus normal PDF re-QA PR #3605](https://github.com/bad-antics/lateralus-lang/pull/3605#pullrequestreview-6584257632) | Large opposite-sign overflow in `normal_pdf` | Base emitted zero in both directions; exact head emitted `2.977821368277e-312`; base/head suites passed 2062/2063; Ruff, diff checks, and DCO were clean; approved |
 | [Lateralus bloom tutorial QA PR #3616](https://github.com/bad-antics/lateralus-lang/pull/3616#pullrequestreview-6584668760) | Bloom-filter deduplication tutorial and pinned vectors | Base/head suites passed 2062/2062 and diff checks were clean, but Python and C99 paths failed on unresolved Bloom imports and the commit lacked Signed-off-by; changes requested |
 | [Lateralus test-runner exit QA PR #3617](https://github.com/bad-antics/lateralus-lang/pull/3617#pullrequestreview-6584863623) | Wrapper success when a pytest subprocess fails to start | Base exited 0 despite `status: failed`; head propagated failure and exited 1; base/head suites passed 2062/2062, Ruff and diff checks were clean, DCO present; approved |
+| [Lateralus notebook errors QA PR #3619](https://github.com/bad-antics/lateralus-lang/pull/3619#pullrequestreview-6585446042) | Preserve failed-cell tracebacks in Markdown exports | Base omitted Markdown traceback while HTML included it; head included both; focused suites passed 39/39 and 43/43, full suites 2062/2062 and 2066/2066; Ruff, diff checks, and DCO clean; approved |
 
 ## Working style
 
